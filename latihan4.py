@@ -34,7 +34,6 @@ def main():
             diskon = 0.10
     else:
         diskon = 0.0
-    # FIXME: Tambahkan kondisi elif dan else di bawah ini!
     
     
     # --------------------------------------------------
