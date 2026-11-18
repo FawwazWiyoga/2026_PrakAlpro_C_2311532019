@@ -7,13 +7,55 @@ full_name = first_name.strip() + " " + last_name.strip()
 print(full_name)
 print(full_name.title())
 
+first_name = " Siti"
+last_name = "Aisyah"
+nim = "2810511023"
+full_name = first_name.strip() + " " + last_name.strip()
+username = first_name.strip().lower() + nim [-3:]
+print(full_name)
+print(username)
 
-full_name = " Siti Aisyah "
-nim = "2610511023"
-parts = full_name.strip().split("",1)
 
-last_nim = nim[-3:]
-fit_name = first_name + nim
-print (fit_name)
+first_name = " Siti"
+last_name = "Aisyah"
+nim = "2810511023"
+full_name = first_name.strip() + " " + last_name.strip()
+username = first_name.strip().lower() + nim [-3:]
+print(full_name)
+print(username)
 
 
+first_name = " Siti"
+last_name = "Aisyah"
+nim = "2810511023"
+full_name = first_name.strip() + " " + last_name.strip()
+username = first_name.strip().lower() + nim [-3:]
+print(full_name)
+print(username)
+
+
+first_name = "Muhammad Rafi"
+last_name = "Pratama"
+nim = "2610511045"
+full_name = first_name.strip() + " " + last_name.strip()
+username = first_name.strip().lower() + nim [-3:]
+print(full_name)
+print(username)
+
+
+first_name = "Kartika"
+last_name = ""
+nim = "2610511007"
+full_name = first_name.strip() + " " + last_name.strip()
+username = first_name.strip().lower() + nim [-3:]
+print(full_name)
+print(username)
+
+
+first_name = "Fawwaz"
+last_name = "Wiyoga"
+nim = "2311532019"
+full_name = first_name.strip() + " " + last_name.strip()
+username = first_name.strip().lower() + nim [-3:]
+print(full_name)
+print(username)

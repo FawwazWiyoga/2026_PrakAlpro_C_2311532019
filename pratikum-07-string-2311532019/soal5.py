@@ -3,17 +3,20 @@
 
 username = input("Username: ")
 
-if username = char :
-    print ("valid")
-elif username = :
-    print ("valid")
-elif username = :
-    print ("valid")
+if len(username) < 5:
+    print("invalid: minimal 5 karakter")
+elif not username.isalnum():
+    print("invalid: hanya huruf dan digit")
+elif not username[0].isalpha():
+    print("invalid: harus mulai dengan huruf ")
 else:
-    print ("invalid") 
-# Check the rules in a safe order and print the first rule that fails.
-# Messages:
-#   "Invalid: at least 5 characters"
-#   "Invalid: letters and digits only"
-#   "Invalid: must start with a letter"
-#   "Valid"
+    print("valid")
+
+
+
+nim = input("Nim: ")
+
+if len(nim) == 10 and nim.isdigit():
+    print(f"invalid : intake year 20{nim[:2]}")
+else:
+    print("Invalid NIM")
