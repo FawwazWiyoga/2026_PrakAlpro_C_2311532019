@@ -1,31 +1,30 @@
-n = int(input())
-kas_2019 = {}  
+n_2019 = int(input())
 
-for _ in range(n):
-    baris_2019 = input().split()
-    nama_2019 = baris_2019[0]
-    nominal_2019 = int(baris_2019[1])
-    
-    if nama in kas_2019:
-        kas_2019[nama] += nominal_2019
+cash_2019 = {}
+
+for i_2019 in range(n_2019):
+    data_2019 = input().split()
+
+    name_2019 = data_2019[0]
+    amount_2019 = int(data_2019[1])
+
+    if name_2019 in cash_2019:
+        cash_2019[name_2019] += amount_2019
     else:
-        kas_2019[nama] = nominal_2019
+        cash_2019[name_2019] = amount_2019
 
+total_cash_2019 = 0
+top_name_2019 = ""
+top_amount_2019 = -1
 
-for nama, total in kas_2019.items():
-    print(f"{nama}: {total}")
+for name_2019, amount_2019 in cash_2019.items():
+    print(f"{name_2019}: {amount_2019}")
 
+    total_cash_2019 += amount_2019
 
-total_kas = sum(kas_2019.values())
-print(f"Total cash: {total_kas}")
+    if amount_2019 > top_amount_2019:
+        top_amount_2019 = amount_2019
+        top_name_2019 = name_2019
 
-
-top_nama = ""
-top_total = -1
-
-for nama, total in kas_2019.items():
-    if total > top_total:
-        top_total = total
-        top_nama = nama
-
-print(f"Top contributor: {top_nama} ({top_total})")
+print(f"Total cash: {total_cash_2019}")
+print(f"Top contributor: {top_name_2019} ({top_amount_2019})")
