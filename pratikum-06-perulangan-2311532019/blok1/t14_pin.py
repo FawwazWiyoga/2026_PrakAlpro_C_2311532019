@@ -1,21 +1,18 @@
-correct_pin = "1234"
-attempt = 1
-MAX_ATTEMPTS = 3
+# Muhammad Fawwaz Wiyoga
+# 2311532019
 
-pin = input("enter pin :")
+correct_pin_2019 = "1234"
+attempt_2019 = 1
+MAX_ATTEMPTS_2019 = 3
 
-while pin != correct_pin and attempt < MAX_ATTEMPTS:
-    print ("incorect pin")
-    attempt += 1
+pin_2019 = input("Enter PIN: ")
 
-pin = input("enter pin :")
+while pin_2019 != correct_pin_2019 and attempt_2019 < MAX_ATTEMPTS_2019:
+    print("Incorrect PIN.")
+    attempt_2019 += 1
+    pin_2019 = input("Enter PIN: ")
 
-if pin == correct_pin:
-    print ("acces granted")
+if pin_2019 == correct_pin_2019:
+    print("Access granted")
 else:
-    print ("account locked")
-        
-    
-
-
-
+    print("Account locked")
